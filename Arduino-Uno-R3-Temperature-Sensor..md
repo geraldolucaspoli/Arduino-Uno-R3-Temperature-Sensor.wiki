@@ -15,10 +15,12 @@ Materials:
 1-Display 16×2
 
 Arduino Code:
+https://github.com/geraldolucaspoli/Arduino-Uno-R3-Temperature-Sensor/blob/master/arduinoCode
 
 the Arduino’s code is sending information to a COM port. As I’m not using an ethernet interface it needs some interface to colect the temperature and humidity. To do so I’ve developed the java program as follow to colect the information through the COM port.
 
 Java Code
+https://github.com/geraldolucaspoli/Arduino-Uno-R3-Temperature-Sensor/blob/master/javaReadCOM
 
 The design is pretty simple.
 This project is intended to be used for people interested on monitor the Server’s humidity and temperature.
